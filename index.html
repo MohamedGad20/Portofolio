@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <!-- Meta Tags -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="My Portfolio showcases my skills and projects as a Frontend Developer."
+    />
+    <meta
+      name="keywords"
+      content="Frontend Developer, Portfolio, Web Development"
+    />
+    <meta property="og:title" content="My Portfolio" />
+    <meta
+      property="og:description"
+      content="Showcasing my skills and projects as a Frontend Developer."
+    />
+    <meta property="og:image" content="./assets" />
+    <meta property="og:url" content="https://yourwebsite.com" />
+
+    <!-- Page Title -->
+    <title id="page-title">My Portfolio</title>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./Css/styles.css" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+
+    <!-- AOS Library for Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Toastr Notifications -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css"
+    />
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#C19A6B" />
+    <link
+      rel="apple-touch-icon"
+      sizes="192x192"
+      href="assets/icon-192x192.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="512x512"
+      href="assets/icon-512x512.png"
+    />
+  </head>
+  <body>
+    <!-- Preloader -->
+    <div class="preloader">
+      <div class="spinner"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="progress-container">
+      <div class="progress-bar"></div>
+    </div>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+      <button id="lang-en">English</button>
+      <button id="lang-ar">العربية</button>
+    </div>
+
+    <!-- Theme Switcher -->
+    <div class="theme-switcher">
+      <button id="toggle-dark-mode">🌙 Dark Mode</button>
+    </div>
+
+    <!-- Scroll To Top Button -->
+    <button id="scroll-to-top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Header Section -->
+    <header class="header neumorphism">
+      <div class="container">
+        <div class="logo" id="logo">Mohammad</div>
+        <nav class="nav">
+          <ul class="nav-links">
+            <li><a href="#home" id="nav-home">Home</a></li>
+            <li><a href="#about" id="nav-about">About</a></li>
+            <li><a href="#skills" id="nav-skills">Skills</a></li>
+            <li><a href="#projects" id="nav-projects">Projects</a></li>
+            <li><a href="#contact" id="nav-contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container glass-effect">
+        <h1 id="hero-title">Welcome to My Portfolio</h1>
+        <p id="hero-subtitle"><span id="typed-text"></span></p>
+        <a
+          href="./assets/My Resume.pdf"
+          download
+          class="btn neumorphism-btn tooltip"
+          id="download-cv"
+        >
+          <span class="tooltiptext">Download My CV</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about" data-aos="fade-up">
+      <div class="container">
+        <img
+          src="assets/profile.jpg"
+          alt="Profile Picture"
+          class="profile-image skeleton"
+          loading="lazy"
+        />
+        <h2 id="about-title">About Me</h2>
+        <p id="about-text">
+          I’m a Front-End Developer who loves elegant and responsive UI. Lorem
+          ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, nemo
+          soluta? Velit eos adipisci accusamus. Reprehenderit eos officia
+          dignissimos possimus dolore sint! Impedit suscipit itaque tempore
+          saepe, repellat voluptas animi. Culpa debitis vel fuga. Doloremque
+          quod provident quia minus cupiditate odit similique tempora ex optio,
+          pariatur nostrum quis quo iusto neque esse natus perferendis nesciunt
+          voluptatem sed laboriosam at sunt dolores! Nobis ducimus cumque
+          quaerat? Explicabo, officia molestiae culpa iste officiis autem
+          reprehenderit dicta molestias earum deserunt adipisci aliquid minus
+          error, optio sit quis, provident voluptatum expedita. Suscipit unde
+          dignissimos officia cum nulla ex maxime est iure vitae eum! Dolore!
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills" data-aos="fade-up">
+      <div class="container">
+        <h2 id="skills-title">My Skills</h2>
+        <div class="skill-list">
+          <div class="skill-item">
+            <h3>HTML & CSS</h3>
+            <div class="progress-bar-container">
+              <div class="progress-bar" style="width: 90%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <h3>JavaScript</h3>
+            <div class="progress-bar-container">
+              <div class="progress-bar" style="width: 80%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects" data-aos="fade-up">
+      <div class="container">
+        <h2 id="projects-title">My Projects</h2>
+        <div class="swiper-container">
+          <div class="swiper-wrapper">
+            <!-- Project 1 -->
+            <div class="swiper-slide project-card glass-effect">
+              <img
+                src="assets/project1.jpg"
+                alt="Project 1"
+                class="skeleton"
+                loading="lazy"
+              />
+              <h3 id="project1-title">Project 1</h3>
+              <a
+                href="https://mohamedgad20.github.io/Budget-Planner/"
+                target="_self"
+                class="btn neumorphism-btn tooltip"
+                id="project1-btn"
+              >
+                <span class="tooltiptext">View on GitHub</span>
+              </a>
+            </div>
+            <!-- Project 2 -->
+            <div class="swiper-slide project-card glass-effect">
+              <img
+                src="assets/project2.jpg"
+                alt="Project 2"
+                class="skeleton"
+                loading="lazy"
+              />
+              <h3 id="project2-title">Project 2</h3>
+              <a href="#" class="btn neumorphism-btn tooltip" id="project2-btn">
+                <span class="tooltiptext">View on GitHub</span>
+              </a>
+            </div>
+            <!-- Project 3 -->
+            <div class="swiper-slide project-card glass-effect">
+              <img
+                src="assets/project3.jpg"
+                alt="Project 3"
+                class="skeleton"
+                loading="lazy"
+              />
+              <h3 id="project3-title">Project 3</h3>
+              <a href="#" class="btn neumorphism-btn tooltip" id="project3-btn">
+                <span class="tooltiptext">View on GitHub</span>
+              </a>
+            </div>
+          </div>
+          <!-- Pagination -->
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact" data-aos="fade-up">
+      <div class="container">
+        <h2 id="contact-title">Contact Me</h2>
+        <form class="contact-form glass-effect" id="contact-form">
+          <input
+            type="text"
+            name="name"
+            placeholder="Your Name"
+            required
+            id="contact-name"
+          />
+          <input
+            type="email"
+            name="email"
+            placeholder="Your Email"
+            required
+            id="contact-email"
+          />
+          <textarea
+            name="message"
+            placeholder="Your Message"
+            required
+            id="contact-message"
+          ></textarea>
+          <button type="submit" class="btn neumorphism-btn" id="contact-btn">
+            Send
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer neumorphism">
+      <div class="container">
+        <p id="footer-text">&copy; 2023 Mohammad. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" id="footer-github"
+            ><i class="fab fa-github"></i> GitHub</a
+          >
+          <a href="#" id="footer-linkedin"
+            ><i class="fab fa-linkedin"></i> LinkedIn</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="./JS/script.Js"></script>
+  </body>
+</html>

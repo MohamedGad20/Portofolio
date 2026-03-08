@@ -1,0 +1,607 @@
+/* ==============================
+   General Reset
+   ============================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  color: #fff;
+  background: #3e2723;
+  transition: background-color 0.5s ease, color 0.5s ease; /* Smooth Transition for Dark/Light Mode */
+  scroll-behavior: smooth; /* Smooth Scrolling */
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ==============================
+     Preloader
+     ============================== */
+.preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #3e2723;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.spinner {
+  border: 5px solid #c19a6b;
+  border-top: 5px solid transparent;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* ==============================
+     Scroll Progress Bar
+     ============================== */
+.progress-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: #3e2723;
+  z-index: 9999;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: #c19a6b;
+  transition: width 0.3s ease;
+}
+
+/* ==============================
+     Header
+     ============================== */
+.header {
+  background: linear-gradient(135deg, #3e2723, #4b3832);
+  color: #efe5dc;
+  padding: 1rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #efe5dc;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: #c19a6b;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #a67b5b;
+}
+
+/* Hamburger Menu */
+#menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  #menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 1rem;
+    background: #3e2723;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+}
+
+/* ==============================
+     Language Switcher
+     ============================== */
+.language-switcher {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1000;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.language-switcher button {
+  background: #c19a6b;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.language-switcher button:hover {
+  background: #a67b5b;
+}
+
+/* ==============================
+     Theme Switcher
+     ============================== */
+.theme-switcher {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  z-index: 1000;
+}
+
+#toggle-dark-mode {
+  background: #c19a6b;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+#toggle-dark-mode:hover {
+  background: #a67b5b;
+}
+
+/* ==============================
+     Scroll To Top Button
+     ============================== */
+#scroll-to-top {
+  position: fixed;
+  bottom: 60px;
+  right: 20px;
+  background: #c19a6b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  display: none;
+  z-index: 1000;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+#scroll-to-top:hover {
+  transform: scale(1.1);
+}
+
+/* ==============================
+     Glassmorphism Effect
+     ============================== */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+/* ==============================
+     Neumorphism Design (بدون الـ White Shadow)
+     ============================== */
+.neumorphism-btn {
+  background: #efe5dc;
+  color: #4b3832;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.neumorphism-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ==============================
+     Hero Section with Transparent Video Background
+     ============================== */
+.hero {
+  position: relative;
+  color: #efe5dc;
+  padding: 4rem 0;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* Prevent video overflow */
+}
+
+.hero video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  z-index: -1; /* Place video behind content */
+  opacity: 0.7; /* Adjust transparency of the video */
+  filter: brightness(
+    0.8
+  ); /* Darken the video slightly for better readability */
+}
+
+.hero .container {
+  position: relative;
+  z-index: 1; /* Ensure content is above the video */
+}
+
+.hero .container.glass-effect {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  padding: 2rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.hero .btn {
+  background: #a67b5b;
+  color: white;
+  padding: 1rem 2rem;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  display: inline-block;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.hero .btn:hover {
+  transform: scale(1.1);
+  background: #8f5e46;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .hero .btn {
+    padding: 0.8rem 1.5rem;
+  }
+}
+
+/* ==============================
+     About Section with Gradient
+     ============================== */
+.about {
+  background: linear-gradient(135deg, #efe5dc, #c19a6b);
+  color: #6f4e37;
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.about .profile-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 2rem;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.about p {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .about .profile-image {
+    width: 150px;
+    height: 150px;
+  }
+
+  .about h2 {
+    font-size: 1.5rem;
+  }
+
+  .about p {
+    font-size: 1rem;
+  }
+}
+
+/* ==============================
+     Skills Section with Gradient
+     ============================== */
+.skills {
+  background: linear-gradient(135deg, #c19a6b, #a67b5b);
+  color: #3e2723;
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.skill-list {
+  margin-top: 2rem;
+}
+
+.skill-item {
+  margin-bottom: 1rem;
+}
+
+.progress-bar-container {
+  background: #f0f0f0;
+  border-radius: 5px;
+  overflow: hidden;
+  height: 10px;
+  margin-top: 0.5rem;
+}
+
+.progress-bar {
+  background: #a67b5b;
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+/* ==============================
+     Projects Section with Gradient
+     ============================== */
+.projects {
+  background: linear-gradient(135deg, #c19a6b, #a67b5b);
+  color: #3e2723;
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.swiper-container {
+  width: 100%;
+  padding: 2rem 0;
+}
+
+.project-card {
+  background: #efe5dc;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 2rem;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.project-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.project-card .btn {
+  background: #6f4e37;
+  color: white;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.project-card .btn:hover {
+  transform: scale(1.1);
+  background: #5d3d2e;
+}
+
+@media (max-width: 768px) {
+  .project-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .project-card .btn {
+    padding: 0.5rem 0.8rem;
+  }
+}
+
+/* ==============================
+     Contact Section with Gradient
+     ============================== */
+.contact {
+  background: linear-gradient(135deg, #3e2723, #a67b5b);
+  color: #efe5dc;
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+  margin: auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.8rem;
+  border: none;
+  border-radius: 5px;
+  background: #efe5dc;
+  color: #4b3832;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  transform: scale(1.02);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.contact-form button {
+  background: #a67b5b;
+  color: white;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.contact-form button:hover {
+  transform: scale(1.1);
+  background: #8f5e46;
+}
+
+@media (max-width: 768px) {
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 0.9rem;
+    padding: 0.6rem;
+  }
+
+  .contact-form button {
+    padding: 0.6rem;
+  }
+}
+
+/* ==============================
+     Footer Section with Gradient
+     ============================== */
+.footer {
+  background: linear-gradient(135deg, #3e2723, #4b3832);
+  color: #efe5dc;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.footer .social-links {
+  margin-top: 1rem;
+}
+
+.footer .social-links a {
+  color: #c19a6b;
+  margin: 0 0.5rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer .social-links a:hover {
+  color: #a67b5b;
+}
+
+/* ==============================
+     Dark Mode
+     ============================== */
+.dark-mode body {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+.dark-mode .header {
+  background: linear-gradient(135deg, #121212, #2c2c2c);
+}
+
+.dark-mode .nav-links a {
+  color: #a67b5b;
+}
+
+.dark-mode .hero {
+  background: linear-gradient(135deg, #121212, #2c2c2c);
+}
+
+.dark-mode .about {
+  background: linear-gradient(135deg, #1e1e1e, #333);
+}
+
+.dark-mode .projects {
+  background: linear-gradient(135deg, #2c2c2c, #444);
+}
+
+.dark-mode .project-card {
+  background: #3e2723;
+  color: #e0e0e0;
+}
+
+.dark-mode .project-card h3 {
+  color: #c19a6b;
+}
+
+.dark-mode .project-card .btn {
+  background: #a67b5b;
+  color: white;
+}
+
+.dark-mode .contact {
+  background: linear-gradient(135deg, #121212, #333);
+}
+
+.dark-mode .footer {
+  background: linear-gradient(135deg, #121212, #222);
+}
+  
