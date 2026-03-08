@@ -1,0 +1,33 @@
+{
+  "page-title": "محفظتي",
+  "logo": "محمد",
+  "nav-home": "الرئيسية",
+  "nav-about": "عني",
+  "nav-projects": "المشاريع",
+  "nav-contact": "اتصل بي",
+  "hero-title": "مرحبًا بكم في محفظتي",
+  "about-title": "عني",
+  "about-text": "أنا مطور واجهة أمامية أحب التصميمات الأنيقة والمتجاوبة.",
+  "projects-title": "مشاريعي",
+  "project1-title": "مشروع 1",
+  "project2-title": "مشروع 2",
+  "project3-title": "مشروع 3",
+  "contact-title": "اتصل بي",
+  "contact-name": "اسمك",
+  "contact-email": "بريدك الإلكتروني",
+  "contact-message": "رسالتك",
+  "contact-btn": "إرسال",
+  "footer-text": "© 2023 محمد. جميع الحقوق محفوظة.",
+  "footer-github": "GitHub",
+  "footer-linkedin": "LinkedIn",
+  "feedback-title": "التقييم",
+  "feedback-label": "قيم الموقع:",
+  "feedback-submit": "إرسال",
+  "feedback-options": {
+    "5": "ممتاز",
+    "4": "جيد جدًا",
+    "3": "جيد",
+    "2": "ضعيف",
+    "1": "سيئ جدًا"
+  }
+}

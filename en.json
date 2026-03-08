@@ -1,0 +1,33 @@
+{
+  "page-title": "My Portfolio",
+  "logo": "Mohammad",
+  "nav-home": "Home",
+  "nav-about": "About",
+  "nav-projects": "Projects",
+  "nav-contact": "Contact",
+  "hero-title": "Welcome to My Portfolio",
+  "about-title": "About Me",
+  "about-text": "I’m a Front-End Developer who loves elegant and responsive UI.",
+  "projects-title": "My Projects",
+  "project1-title": "Project 1",
+  "project2-title": "Project 2",
+  "project3-title": "Project 3",
+  "contact-title": "Contact Me",
+  "contact-name": "Your Name",
+  "contact-email": "Your Email",
+  "contact-message": "Your Message",
+  "contact-btn": "Send",
+  "footer-text": "© 2023 Mohammad. All rights reserved.",
+  "footer-github": "GitHub",
+  "footer-linkedin": "LinkedIn",
+  "feedback-title": "Feedback",
+  "feedback-label": "Rate the website:",
+  "feedback-submit": "Submit",
+  "feedback-options": {
+    "5": "Excellent",
+    "4": "Very Good",
+    "3": "Good",
+    "2": "Poor",
+    "1": "Terrible"
+  }
+}
